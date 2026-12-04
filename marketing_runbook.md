@@ -7,7 +7,6 @@ This role is responsible for the image, branding, social media posts, and everyt
 ### General Tasks
 
 * Creating social media posts
-* Designing swag (stickers, tees, banners)
 * Creating digital assets as needed
 * etc.
 
