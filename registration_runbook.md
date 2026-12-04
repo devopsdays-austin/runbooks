@@ -19,8 +19,8 @@ The role of registration is centered around the idea of selling / supplying DevO
 
 ### Prior To Conference 
 
-* **February** - Early Bird Ticket Sales
-* **March / Early April** - Normal Ticket Sales
+* **mid-December** - Early Bird Ticket Sales
+* **when Early Bird sells out** - Normal Ticket Sales
 * **April** - Final Promotion Push Ticket Sales
 * **May** - Ensure Volunteer staff has been identified and understands responsibilities
 
