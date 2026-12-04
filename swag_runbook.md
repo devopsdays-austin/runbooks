@@ -28,7 +28,7 @@ This includes badges, lanyards, t-shirts, and gifts for speakers/organizers/volu
   - Select vendor, designs for badges (note: get nicer ones so its a keepsake, recommended by Karthik)
 * Sponsor Lanyards
   - Select vendor, designs for lanyard
-  - Consider having 2 different color lanyards, if supporting "Color X == pictures of me ok" and "Color Y == pictures not ok"
+  - Consider having 2 different color lanyards, if supporting "Color X == pictures of me ok" and "Color Y == pictures not ok." If budget won't allow, a red / green sticker on the badge does the trick.
 
 ## Important Dates
 ### In the beginning
